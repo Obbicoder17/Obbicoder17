@@ -15,7 +15,7 @@ I am an aspiring Full Stack Developer, currently studying in Class 11 and learni
 - 📫 Contact: **obbicoder17@gmail.com**
 
 ## 🛠 Skills
-<img src="https://skillicons.dev/icons?i=html,css,js,java,bootstrap,react,nodejs,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode" />
 
 ## 📊 GitHub Stats
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=obbicoder17&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" />
